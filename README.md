@@ -1,7 +1,7 @@
 # Maheshwaram Ganesh — Personal Portfolio
 
 > **Full-Stack & AI Developer** | Building RAG Apps & AI Agents  
-> 🌐 [ganesh-portfolio-iota.vercel.app](https://ganesh-portfolio-iota.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/maheshwaram-ganesh-182a84325/) · 🐙 [GitHub](https://github.com/Ganesh2325)
+> 🌐 [https://ganesh-portfolio-pearl.vercel.app](https://ganesh-portfolio-pearl.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/maheshwaram-ganesh-182a84325/) · 🐙 [GitHub](https://github.com/Ganesh2325)
 
 ---
 
@@ -100,16 +100,6 @@ Voice orchestrator that hands tasks to specialised agents with safety controls.
 - Hands-on experience in Python, Deep Learning, Computer Vision, and Agile-based project workflows
 
 🔗 [Related Repository](https://github.com/Ganesh2325/Oil-Spill-Detection-)
-
----
-
-## 🎓 Education
-
-| Degree | Institution | Period | Score |
-|---|---|---|---|
-| B.Tech — Computer Science & Engineering | Lovely Professional University, Phagwara, Punjab | Aug 2024 – Present | CGPA: 7.05 |
-| Diploma — Computer Science | Sree Datta Engineering and Science College, Hyderabad | Aug 2021 – Apr 2024 | 77% |
-| Matriculation (10th) | Telangana State Model School, Jangaon | Jun 2020 – May 2021 | CGPA: 9.5 |
 
 ---
 
